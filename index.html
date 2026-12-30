@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h2>User Login</h2>
+
+    <form onsubmit="return validateLogin()">
+
+        <input type="text" id="loginEmail"
+               placeholder="Enter Email">
+
+        <span id="loginEmailError" class="error"></span>
+
+        <input type="password" id="loginPassword"
+               placeholder="Enter Password">
+
+        <span id="loginPasswordError" class="error"></span>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>New User?
+        <a href="register.html">Register Here</a>
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+ <footer style="text-align: center;">
+    <a style="text-decoration: none;" href="https://www.tutsraja.com">Tuts Raja</a> &copy; 2026</footer>
+</body>
+</html>
